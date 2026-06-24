@@ -1,6 +1,6 @@
 # <img src="https://giphy.com" width="30"> Neuro Sync Lab | IT Laboratory
 
-Welcome to the official repository of **Neuro Sync Lab**. We design and deploy high-performance software, automated scraping pipelines, custom AI agents, and secure payment integrations.
+Welcome to the official repository of **Neuro Sync Lab**. We design and deploy high-performance software, automated scraping pipelines, custom backend solutions, and secure payment integrations.
 
 ---
 
@@ -16,10 +16,10 @@ Welcome to the official repository of **Neuro Sync Lab**. We design and deploy h
 
 ### 🚀 Production Expertise
 
-* **🤖 Intelligent Automation:** Deep LLM integration, custom workflow automation using Cursor AI & API engines.
+* **⚙️ Business Process Automation:** Custom architecture, internal workflow automation, and system integration.
 * **🌐 Enterprise Web Engines:** High-availability backend services, secure REST/GraphQL API architectures.
-* **💳 Fintech & Payments:** Automated commercial integrations (YooKassa, SberPay, SBP token processing).
-* **📊 Big Data Engineering:** Distributed scrapers, industrial data extraction, and structural ETL pipelines.
+* **💳 Fintech & Payments:** Commercial integrations with modern payment gateways (YooKassa, SberPay, SBP processing).
+* **📊 Data Engineering:** Distributed systems, industrial web scraping, complex data extraction, and structural ETL pipelines.
 
 ---
 
